@@ -1,0 +1,66 @@
+.posts-container {
+  margin: 20px;
+  padding: 5px;
+}
+
+.posts-unordered-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.post-subsection {
+  border: 1px solid #6BB92E;
+  margin-bottom: 10px;
+  padding: 15px;
+  border-radius: 20px;
+  background-color: #fff;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.post-user-profile-container {
+    display: flex;
+    flex-direction: row;
+}
+
+.post-user-profile {
+  width: 50px;
+  height: 50px;
+  background-color: #ddd;
+  border-radius: 50%;
+  margin-right: 10px;
+}
+
+.post-contents p {
+  margin: 0 0 10px 0;
+  border: 1px solid #6BB92E;
+  min-height: 100px;
+  padding: 10px;
+  background-color: #F8F8F8;
+  border-radius: 10px;
+  
+}
+
+.post-contents small {
+    color: #515151;
+    display: flex;
+    flex-direction: row;
+}
+
+.post-contents .fi.fi-rs-heart {
+    margin-left: 10px;
+
+}
+
+.post-contents .fi.fi-ss-heart {
+    color: red;
+    margin-left: 10px;
+
+}
+
+.post-contents .fi.fi-rs-comment-dots {
+    margin-left: 10px;
+}
+
